@@ -1,0 +1,14 @@
+ARQUIVO FICTÍCIO — TESTE DE LABORATÓRIO
+
+Este documento contém apenas dados inventados e foi criado para a atividade educacional de simulação de ransomware.
+
+Projeto: Jardim das Ideias
+Responsável fictício: Alex Exemplo
+Código de teste: LAB-2026-042
+
+Anotações:
+- As sementes de girassol foram separadas para o canteiro azul.
+- A rega de demonstração está marcada para as 10h.
+- O resultado esperado é que o texto possa ser lido novamente após a restauração do arquivo de teste.
+
+Nenhum dado pessoal, senha ou informação real deve ser armazenado neste arquivo.
